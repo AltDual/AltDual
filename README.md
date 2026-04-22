@@ -1,5 +1,6 @@
-## Hi there 👋
+I am Taiki, an aspiring software engineer based in San Francisco.
 
+I mostly use Java and Python, and I am currently working on learning Godot.
 <!--
 **AltDual/AltDual** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
